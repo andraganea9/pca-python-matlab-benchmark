@@ -1,0 +1,42 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "requested_revision": "c9745ed",
+  "dataset_metadata_sha256": "d225e6ed3bb90ce175dea4ffe71e4942545d0faff21c586811577ebf6e761ec4",
+  "preprocessing": "strip title and text, join nonempty fields by one space; strip query text; mean pooling without L2",
+  "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "model_license": "Apache-2.0",
+  "dimensions": 384,
+  "device": "cpu",
+  "dtype": "float32",
+  "model_max_tokens": 256,
+  "removed_normalization_layers": [
+    "2"
+  ],
+  "truncated_documents": 3681,
+  "truncated_queries": 0,
+  "documents_seconds": 124.85295910004061,
+  "queries_seconds": 3.295993100036867,
+  "torch_threads": 4,
+  "batch_size": 32,
+  "versions": {
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.51.3",
+    "huggingface-hub": "0.30.2"
+  },
+  "files": {
+    "corpus_embeddings.npy": "49278701a3b05a4233dc580fc3cb813f204d259427f0d905da7cf2283eb74ef3",
+    "query_embeddings.npy": "23e8526791a39e3e89e11a733388f7c0991913e9cc18b491c451f03960c87bcf",
+    "corpus_ids.json": "0213d0c5f6349d3bb7189543e6c35a974b79fdb39ece75b4f842560c24ea760b",
+    "query_ids.json": "a0f402dcc2f2ab24bc9f5e79226c2ffba8608887866d4f1b77a3b0b7770820a9",
+    "qrels.json": "8896e2301cdeb2f40a093bc9f7f6cdf525280138e2c71a77de98f2893cb85d6c"
+  },
+  "documents": 5183,
+  "queries": 1109,
+  "splits": {
+    "train": 809,
+    "test": 300
+  },
+  "matrix_sha256": "3881f32fad707ad0831b210e3b28e3de224ab0fcb9f61fef2941bdabbf1e2ae3",
+  "query_matrix_sha256": "03ec8e9aacebcef03d2b7378ec8798a949dd7db5716c89fb3c48f9ca973e5d41"
+}

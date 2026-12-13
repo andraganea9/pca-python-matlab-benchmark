@@ -1,0 +1,96 @@
+{
+  "run_id": "20261205-153240-full-124061",
+  "timestamp": "2026-12-05T15:32:40.644812+02:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "machine": "AMD64",
+  "ram_bytes": 33806004224,
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "threadpoolctl": "3.8.0",
+    "psutil": "7.2.2"
+  },
+  "config": {
+    "seed": 42,
+    "warmup": 3,
+    "repeats": 20,
+    "threads": 1,
+    "memory": true,
+    "memory_limit_mib": 4096,
+    "rss_interval_s": 0.002,
+    "timeout_s": 900,
+    "samples": [
+      1000,
+      5000,
+      10000,
+      25000,
+      50000,
+      100000
+    ],
+    "sample_d": 384,
+    "sample_k": 128,
+    "features": [
+      128,
+      256,
+      384,
+      768,
+      1536
+    ],
+    "feature_n": 10000,
+    "feature_k": 64,
+    "wide": [
+      [
+        128,
+        384,
+        64
+      ],
+      [
+        256,
+        768,
+        64
+      ],
+      [
+        512,
+        1536,
+        64
+      ]
+    ],
+    "precision_n": [
+      1000,
+      10000,
+      50000
+    ],
+    "stability": [
+      2000,
+      128,
+      64
+    ],
+    "conditions": [
+      10,
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      100000000
+    ],
+    "component_shape": [
+      10000,
+      384
+    ],
+    "components": [
+      16,
+      32,
+      64,
+      128,
+      256,
+      384
+    ],
+    "experiment": "E9"
+  }
+}

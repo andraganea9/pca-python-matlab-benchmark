@@ -1,0 +1,11 @@
+{
+  "run": "20261205-223216-fresh-rss-2f39aa",
+  "final_numeric": "20261205-225415-full-both-78427d",
+  "matching_fingerprints": [
+    "20261205-223624-quick-both-50b483",
+    "20261205-225415-full-both-78427d"
+  ],
+  "resource_and_software_metadata_match": true,
+  "verified_matlab_trials": 18,
+  "protocol": "pca-fresh-rss-v1"
+}

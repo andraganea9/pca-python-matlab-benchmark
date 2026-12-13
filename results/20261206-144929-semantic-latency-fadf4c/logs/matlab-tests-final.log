@@ -1,0 +1,29 @@
+Running test_pca_algorithms
+....[Warning: Columns of X are linearly dependent to within machine precision.
+Using only the first 1 components to compute TSQUARED.] 
+[> In pca>localTSquared (line 370)
+In pca (line 216)
+In pca_reference (line 5)
+In pca_fit (line 46)
+In test_pca_algorithms>testToolboxReference (line 71)]
+[Warning: Columns of X are linearly dependent to within machine precision.
+Using only the first 1 components to compute TSQUARED.] 
+[> In pca>localTSquared (line 370)
+In pca (line 216)
+In pca_reference (line 5)
+In pca_fit (line 46)
+In test_pca_algorithms>testToolboxReference (line 71)]
+..
+Done test_pca_algorithms
+__________
+
+                        Name                        Passed    Failed    Incomplete    Duration      Details   
+    ____________________________________________    ______    ______    __________    ________    ____________
+
+    {'test_pca_algorithms/testAnalytical'      }    true      false       false        0.72758    {1�1 struct}
+    {'test_pca_algorithms/testDegenerate'      }    true      false       false        0.19656    {1�1 struct}
+    {'test_pca_algorithms/testInvalid'         }    true      false       false       0.066973    {1�1 struct}
+    {'test_pca_algorithms/testRetrievalTies'   }    true      false       false       0.034549    {1�1 struct}
+    {'test_pca_algorithms/testToolboxReference'}    true      false       false        0.35042    {1�1 struct}
+    {'test_pca_algorithms/testControlledDouble'}    true      false       false        0.10163    {1�1 struct}
+

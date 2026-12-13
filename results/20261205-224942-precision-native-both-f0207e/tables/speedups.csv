@@ -1,0 +1,17 @@
+experiment,n,d,k,dtype,kind,condition,threads,example,seed,matrix_sha256,query_matrix_sha256,protocol_version,split,mode,comparison,metric,numerator,denominator,speedup
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,Python,fit_s_median,Python SVD,Python EIG,7.796742167528685
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,Python,transform_s_median,Python SVD,Python EIG,1.4335644410675277
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,Python,inverse_s_median,Python SVD,Python EIG,1.0184532924961716
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,Python,fit_transform_s_median,Python SVD,Python EIG,7.486578765754967
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,MATLAB,fit_s_median,MATLAB SVD,MATLAB EIG,2.1674642234490777
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,MATLAB,transform_s_median,MATLAB SVD,MATLAB EIG,0.773716529512511
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,MATLAB,inverse_s_median,MATLAB SVD,MATLAB EIG,0.6292775172914021
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,MATLAB,fit_transform_s_median,MATLAB SVD,MATLAB EIG,2.8324889170360987
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,EIG,fit_s_median,Python EIG,MATLAB EIG,0.22911067121894524
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,EIG,transform_s_median,Python EIG,MATLAB EIG,0.21991311249425624
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,EIG,inverse_s_median,Python EIG,MATLAB EIG,0.33831567494754294
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,EIG,fit_transform_s_median,Python EIG,MATLAB EIG,0.31701306926132766
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,SVD,fit_s_median,Python SVD,MATLAB SVD,0.8241505497520931
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,SVD,transform_s_median,Python SVD,MATLAB SVD,0.4074613972573156
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,SVD,inverse_s_median,Python SVD,MATLAB SVD,0.5475465173719744
+E4,3000,192,16,float32,gaussian,1.0,1,,42,4d4bc373d51944adde754f7cee313b4c309f7ec01cd09b2ca7b44ca5d513a261,,pca-comparative-v2,,,SVD,fit_transform_s_median,Python SVD,MATLAB SVD,0.8379002998119823

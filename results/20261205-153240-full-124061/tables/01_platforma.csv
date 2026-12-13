@@ -1,0 +1,109 @@
+parametru,valoare
+run_id,"""20261205-153240-full-124061"""
+timestamp,"""2026-12-05T15:32:40.644812+02:00"""
+platform,"""Windows-11-10.0.26200-SP0"""
+processor,"""Intel64 Family 6 Model 189 Stepping 1, GenuineIntel"""
+machine,"""AMD64"""
+ram_bytes,33806004224
+physical_cores,8
+logical_cores,8
+python,"""3.12.10"""
+packages,"{""numpy"": ""2.2.6"", ""scipy"": ""1.15.3"", ""scikit-learn"": ""1.6.1"", ""threadpoolctl"": ""3.8.0"", ""psutil"": ""7.2.2""}"
+BLAS/LAPACK și thread-uri,"{
+  ""SVD-1"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 1,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""EIG-1"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 1,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""EIG-2"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 2,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""SVD-2"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 2,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""EIG-4"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 4,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""SVD-4"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 4,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""EIG-8"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 8,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ],
+  ""SVD-8"": [
+    {
+      ""user_api"": ""blas"",
+      ""internal_api"": ""openblas"",
+      ""num_threads"": 8,
+      ""prefix"": ""libscipy_openblas"",
+      ""filepath"": ""<USER_HOME>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll"",
+      ""version"": ""0.3.29"",
+      ""threading_layer"": ""pthreads"",
+      ""architecture"": ""Haswell""
+    }
+  ]
+}"

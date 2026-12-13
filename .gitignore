@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+*.py[cod]
+*.zip
+*.mat
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+data/model-cache/
+results/*/checkpoints/
+results/*/matlab_jobs/

@@ -1,0 +1,2 @@
+run_id,runtime,environment,method,experiment,k,case,protocol_version,n,d,dtype,kind,seed,threads,matrix_sha256,query_matrix_sha256,execution_order,status,reason
+20261205-215608-semantic-both-e0707e,MATLAB,MATLAB,EIG,E7,32,reduced,pca-comparative-v2,5183,384,float32,SciFact,42,1,3881f32fad707ad0831b210e3b28e3de224ab0fcb9f61fef2941bdabbf1e2ae3,03ec8e9aacebcef03d2b7378ec8798a949dd7db5716c89fb3c48f9ca973e5d41,12,failed,MATLAB deadline reached waiting for e1302e1c92d24f67860d4a715d34017e.json

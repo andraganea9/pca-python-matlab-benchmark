@@ -1,0 +1,10 @@
+{
+  "sources": [
+    "20261205-224942-precision-native-both-f0207e",
+    "20261205-225004-controlled-precision-both-17f158"
+  ],
+  "elapsed_s": 44.07799999997951,
+  "total": 8,
+  "failed": 0,
+  "equivalence_failures": 0
+}

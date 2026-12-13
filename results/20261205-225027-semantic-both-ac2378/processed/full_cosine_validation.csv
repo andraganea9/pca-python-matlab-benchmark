@@ -1,0 +1,9 @@
+runtime,method,split,identical_top10_queries,queries,full_cosine_max_error,passed
+MATLAB,EIG,train,809,809,1.430511474609375e-06,True
+MATLAB,EIG,test,300,300,1.2516975402832031e-06,True
+Python,EIG,train,809,809,8.940696716308594e-07,True
+Python,EIG,test,300,300,7.152557373046875e-07,True
+Python,SVD,train,809,809,7.748603820800781e-07,True
+Python,SVD,test,300,300,7.748603820800781e-07,True
+MATLAB,SVD,train,809,809,1.1324882507324219e-06,True
+MATLAB,SVD,test,300,300,1.1324882507324219e-06,True

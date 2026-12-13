@@ -1,0 +1,14 @@
+{
+  "timing_calls": 55800,
+  "preprocessing_samples": 180,
+  "controls": 223740,
+  "query_conversion_samples": 83700,
+  "sessions": 6,
+  "valid_configuration_rounds": 36,
+  "order_rows": 576,
+  "semantic_checks": 36,
+  "verified_document_links": 106,
+  "figures_png": 6,
+  "figures_pdf": 6,
+  "input_sha256_verified": true
+}

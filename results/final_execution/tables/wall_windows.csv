@@ -1,0 +1,7 @@
+experiment,seconds,definition
+E1,73.72767925262451,elapsed between last checkpoints of consecutive experiments; E1 starts at worker startup
+E2,1104.4865362644196,elapsed between last checkpoints of consecutive experiments; E1 starts at worker startup
+E3,835.2046420574188,elapsed between last checkpoints of consecutive experiments; E1 starts at worker startup
+E4,481.22910833358765,elapsed between last checkpoints of consecutive experiments; E1 starts at worker startup
+E5,82.46873617172241,elapsed between last checkpoints of consecutive experiments; E1 starts at worker startup
+E6,672.579183101654,elapsed between last checkpoints of consecutive experiments; E1 starts at worker startup

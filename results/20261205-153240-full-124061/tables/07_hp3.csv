@@ -1,0 +1,11 @@
+criteriu,indicator,valoare
+Productivitate,Linii ne-goale în common.py,62
+Productivitate,Linii ne-goale în pca_covariance.py,13
+Productivitate,Linii ne-goale în pca_svd.py,10
+Performanță,"Timp, RSS, scalabilitate și precizie",Tabelele E2–E6 și E9 când există
+Portabilitate,Platformă verificată,"Windows, CPU"
+Portabilitate,Formate de interschimb,"NPY, MAT v5, JSON și CSV"
+Portabilitate,Licență comercială Python,Zero licențe necesare pentru rularea Python
+Productivitate,Dependențe directe numerice și testare,"6 pentru execuție și 1 pentru testare: NumPy, SciPy, scikit-learn, Matplotlib, Psutil, Threadpoolctl și Pytest"
+Productivitate,Dependențe directe semantice,"4: PyTorch CPU, Sentence Transformers, Transformers și huggingface-hub"
+Productivitate,Reutilizare,"Interfață comună, CLI, profiluri JSON și Pytest"

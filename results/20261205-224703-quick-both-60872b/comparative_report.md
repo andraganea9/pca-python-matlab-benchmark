@@ -1,0 +1,14 @@
+# Raport comparativ PCA
+
+Rulări sursă 20261205-224703-quick-both-60872b.
+
+| Tabel | Rânduri sursă | Status diferit de ok | Configurații cu ambele medii |
+| --- | ---: | ---: | ---: |
+| numerical | 54 | 0 | 9 |
+| semantic | 0 | 0 | 0 |
+| amortization | 0 | 0 | 0 |
+
+Timpii sunt în secunde, memoria în bytes și metricile de calitate sunt proporții.
+Speedup-ul pe metodă este mediana Python / mediana MATLAB. Speedup-ul pe mediu este SVD / EIG.
+Intervalul nDCG este un bootstrap pereche al diferenței MATLAB − Python, pe aceleași interogări.
+Repetările timpilor se interpretează descriptiv din cauza dependenței temporale.

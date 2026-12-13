@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, cite the tagged software snapshot."
+title: "Modeling and Simulation of PCA for Semantic Vector Representation Optimization Using Python and MATLAB"
+type: software
+authors:
+  - name: "andraganea9"
+version: 1.0.0
+repository-code: "https://github.com/andraganea9/pca-python-matlab-benchmark"
+url: "https://github.com/andraganea9/pca-python-matlab-benchmark/tree/v1.0.0"

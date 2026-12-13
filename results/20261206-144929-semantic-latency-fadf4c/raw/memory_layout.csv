@@ -1,0 +1,217 @@
+round,runtime,representation,role,shape,dtype,bytes,strides,c_contiguous,f_contiguous,owndata,column_major
+1,Python,B3 EIG,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B3 EIG,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+1,Python,B3 EIG,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B3 EIG,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B3 EIG,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+1,Python,B3 EIG,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,B3 EIG,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,B3 EIG,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,PCA128 EIG,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,PCA128 EIG,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+1,Python,PCA128 EIG,corpus_projected,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+1,Python,PCA128 EIG,corpus_unit,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+1,Python,PCA128 EIG,corpus_transpose,"[128, 5183]",float32,2653696,"[4, 512]",False,True,False,
+1,Python,PCA128 EIG,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,PCA128 EIG,query_projected,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+1,Python,PCA128 EIG,query_unit,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+1,Python,B1,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B1,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+1,Python,B1,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B1,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B1,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+1,Python,B1,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,B1,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,B1,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,B2,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B2,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+1,Python,B2,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B2,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B2,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+1,Python,B2,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,B2,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,B2,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,B3 SVD,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B3 SVD,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+1,Python,B3 SVD,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B3 SVD,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,B3 SVD,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+1,Python,B3 SVD,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,B3 SVD,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,B3 SVD,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+1,Python,PCA128 SVD,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+1,Python,PCA128 SVD,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+1,Python,PCA128 SVD,corpus_projected,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+1,Python,PCA128 SVD,corpus_unit,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+1,Python,PCA128 SVD,corpus_transpose,"[128, 5183]",float32,2653696,"[4, 512]",False,True,False,
+1,Python,PCA128 SVD,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+1,Python,PCA128 SVD,query_projected,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+1,Python,PCA128 SVD,query_unit,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+1,MATLAB,B1,input_corpus,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B1,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B1,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+1,MATLAB,B1,query_projected,"[32, 384]",single,49152,,,,,True
+1,MATLAB,B2,input_corpus,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B2,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B2,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+1,MATLAB,B2,query_projected,"[32, 384]",single,49152,,,,,True
+1,MATLAB,B3 EIG,input_corpus,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B3 EIG,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B3 EIG,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+1,MATLAB,B3 EIG,query_projected,"[32, 384]",single,49152,,,,,True
+1,MATLAB,B3 SVD,input_corpus,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B3 SVD,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,B3 SVD,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+1,MATLAB,B3 SVD,query_projected,"[32, 384]",single,49152,,,,,True
+1,MATLAB,PCA128 EIG,input_corpus,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,PCA128 EIG,corpus_unit,"[5183, 128]",single,2653696,,,,,True
+1,MATLAB,PCA128 EIG,corpus_transpose,"[128, 5183]",single,2653696,,,,,True
+1,MATLAB,PCA128 EIG,query_projected,"[32, 128]",single,16384,,,,,True
+1,MATLAB,PCA128 SVD,input_corpus,"[5183, 384]",single,7961088,,,,,True
+1,MATLAB,PCA128 SVD,corpus_unit,"[5183, 128]",single,2653696,,,,,True
+1,MATLAB,PCA128 SVD,corpus_transpose,"[128, 5183]",single,2653696,,,,,True
+1,MATLAB,PCA128 SVD,query_projected,"[32, 128]",single,16384,,,,,True
+2,MATLAB,B1,input_corpus,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B1,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B1,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+2,MATLAB,B1,query_projected,"[32, 384]",single,49152,,,,,True
+2,MATLAB,B2,input_corpus,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B2,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B2,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+2,MATLAB,B2,query_projected,"[32, 384]",single,49152,,,,,True
+2,MATLAB,B3 EIG,input_corpus,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B3 EIG,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B3 EIG,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+2,MATLAB,B3 EIG,query_projected,"[32, 384]",single,49152,,,,,True
+2,MATLAB,B3 SVD,input_corpus,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B3 SVD,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,B3 SVD,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+2,MATLAB,B3 SVD,query_projected,"[32, 384]",single,49152,,,,,True
+2,MATLAB,PCA128 EIG,input_corpus,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,PCA128 EIG,corpus_unit,"[5183, 128]",single,2653696,,,,,True
+2,MATLAB,PCA128 EIG,corpus_transpose,"[128, 5183]",single,2653696,,,,,True
+2,MATLAB,PCA128 EIG,query_projected,"[32, 128]",single,16384,,,,,True
+2,MATLAB,PCA128 SVD,input_corpus,"[5183, 384]",single,7961088,,,,,True
+2,MATLAB,PCA128 SVD,corpus_unit,"[5183, 128]",single,2653696,,,,,True
+2,MATLAB,PCA128 SVD,corpus_transpose,"[128, 5183]",single,2653696,,,,,True
+2,MATLAB,PCA128 SVD,query_projected,"[32, 128]",single,16384,,,,,True
+2,Python,B3 EIG,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B3 EIG,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+2,Python,B3 EIG,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B3 EIG,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B3 EIG,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+2,Python,B3 EIG,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,B3 EIG,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,B3 EIG,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,PCA128 EIG,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,PCA128 EIG,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+2,Python,PCA128 EIG,corpus_projected,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+2,Python,PCA128 EIG,corpus_unit,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+2,Python,PCA128 EIG,corpus_transpose,"[128, 5183]",float32,2653696,"[4, 512]",False,True,False,
+2,Python,PCA128 EIG,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,PCA128 EIG,query_projected,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+2,Python,PCA128 EIG,query_unit,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+2,Python,B1,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B1,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+2,Python,B1,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B1,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B1,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+2,Python,B1,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,B1,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,B1,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,B2,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B2,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+2,Python,B2,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B2,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B2,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+2,Python,B2,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,B2,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,B2,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,B3 SVD,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B3 SVD,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+2,Python,B3 SVD,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B3 SVD,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,B3 SVD,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+2,Python,B3 SVD,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,B3 SVD,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,B3 SVD,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+2,Python,PCA128 SVD,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+2,Python,PCA128 SVD,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+2,Python,PCA128 SVD,corpus_projected,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+2,Python,PCA128 SVD,corpus_unit,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+2,Python,PCA128 SVD,corpus_transpose,"[128, 5183]",float32,2653696,"[4, 512]",False,True,False,
+2,Python,PCA128 SVD,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+2,Python,PCA128 SVD,query_projected,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+2,Python,PCA128 SVD,query_unit,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+3,Python,B3 EIG,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B3 EIG,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+3,Python,B3 EIG,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B3 EIG,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B3 EIG,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+3,Python,B3 EIG,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,B3 EIG,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,B3 EIG,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,PCA128 EIG,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,PCA128 EIG,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+3,Python,PCA128 EIG,corpus_projected,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+3,Python,PCA128 EIG,corpus_unit,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+3,Python,PCA128 EIG,corpus_transpose,"[128, 5183]",float32,2653696,"[4, 512]",False,True,False,
+3,Python,PCA128 EIG,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,PCA128 EIG,query_projected,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+3,Python,PCA128 EIG,query_unit,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+3,Python,B1,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B1,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+3,Python,B1,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B1,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B1,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+3,Python,B1,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,B1,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,B1,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,B2,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B2,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+3,Python,B2,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B2,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B2,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+3,Python,B2,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,B2,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,B2,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,B3 SVD,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B3 SVD,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+3,Python,B3 SVD,corpus_projected,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B3 SVD,corpus_unit,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,B3 SVD,corpus_transpose,"[384, 5183]",float32,7961088,"[4, 1536]",False,True,False,
+3,Python,B3 SVD,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,B3 SVD,query_projected,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,B3 SVD,query_unit,"[32, 384]",float32,49152,"[1536, 4]",True,False,True,
+3,Python,PCA128 SVD,input_corpus,"[5183, 384]",float32,7961088,"[1536, 4]",True,False,True,
+3,Python,PCA128 SVD,input_queries,"[300, 384]",float32,460800,"[1536, 4]",True,False,True,
+3,Python,PCA128 SVD,corpus_projected,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+3,Python,PCA128 SVD,corpus_unit,"[5183, 128]",float32,2653696,"[512, 4]",True,False,True,
+3,Python,PCA128 SVD,corpus_transpose,"[128, 5183]",float32,2653696,"[4, 512]",False,True,False,
+3,Python,PCA128 SVD,query_slice,"[32, 384]",float32,49152,"[1536, 4]",True,False,False,
+3,Python,PCA128 SVD,query_projected,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+3,Python,PCA128 SVD,query_unit,"[32, 128]",float32,16384,"[512, 4]",True,False,True,
+3,MATLAB,B1,input_corpus,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B1,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B1,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+3,MATLAB,B1,query_projected,"[32, 384]",single,49152,,,,,True
+3,MATLAB,B2,input_corpus,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B2,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B2,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+3,MATLAB,B2,query_projected,"[32, 384]",single,49152,,,,,True
+3,MATLAB,B3 EIG,input_corpus,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B3 EIG,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B3 EIG,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+3,MATLAB,B3 EIG,query_projected,"[32, 384]",single,49152,,,,,True
+3,MATLAB,B3 SVD,input_corpus,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B3 SVD,corpus_unit,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,B3 SVD,corpus_transpose,"[384, 5183]",single,7961088,,,,,True
+3,MATLAB,B3 SVD,query_projected,"[32, 384]",single,49152,,,,,True
+3,MATLAB,PCA128 EIG,input_corpus,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,PCA128 EIG,corpus_unit,"[5183, 128]",single,2653696,,,,,True
+3,MATLAB,PCA128 EIG,corpus_transpose,"[128, 5183]",single,2653696,,,,,True
+3,MATLAB,PCA128 EIG,query_projected,"[32, 128]",single,16384,,,,,True
+3,MATLAB,PCA128 SVD,input_corpus,"[5183, 384]",single,7961088,,,,,True
+3,MATLAB,PCA128 SVD,corpus_unit,"[5183, 128]",single,2653696,,,,,True
+3,MATLAB,PCA128 SVD,corpus_transpose,"[128, 5183]",single,2653696,,,,,True
+3,MATLAB,PCA128 SVD,query_projected,"[32, 128]",single,16384,,,,,True

@@ -1,0 +1,13 @@
+{
+  "failed": 0,
+  "timing_calls": 55800,
+  "configurations": 12,
+  "configuration_rounds": 36,
+  "microbenchmark_samples": 223740,
+  "query_conversion_samples": 83700,
+  "elapsed_s": 603.453065,
+  "primary_wall_s": 623.94557,
+  "postprocessing_and_conversion_wall_s": 7.787903300020844,
+  "pilot_wall_s": 56.41175289999228,
+  "total_experiment_wall_s": 688.1452262000131
+}

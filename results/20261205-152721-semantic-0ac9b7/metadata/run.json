@@ -1,0 +1,47 @@
+{
+  "run_id": "20261205-152721-semantic-0ac9b7",
+  "timestamp": "2026-12-05T15:27:21.862915+02:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "machine": "AMD64",
+  "ram_bytes": 33806004224,
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "threadpoolctl": "3.8.0",
+    "psutil": "7.2.2"
+  },
+  "config": {
+    "seed": 42,
+    "threads": 1,
+    "torch_threads": 4,
+    "batch_size": 32,
+    "search_batch_size": 32,
+    "warmup": 1,
+    "repeats": 5,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "c9745ed",
+    "components": [
+      256,
+      128,
+      64,
+      32,
+      16
+    ],
+    "cutoffs": [
+      5,
+      10,
+      100
+    ],
+    "distortion_pairs": 10000,
+    "loss_thresholds": [
+      0.01,
+      0.03,
+      0.05
+    ]
+  }
+}

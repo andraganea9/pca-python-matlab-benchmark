@@ -1,0 +1,8 @@
+{
+  "study_revision": 2,
+  "rounds": 3,
+  "warmup": 3,
+  "repeats": 5,
+  "pilot_queries": 32,
+  "budget_s": 2700
+}

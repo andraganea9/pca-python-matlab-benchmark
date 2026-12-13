@@ -1,0 +1,149 @@
+[
+  {
+    "metadata": {
+      "pid": 22692,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "<local path>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "<local path>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ]
+    },
+    "elapsed_s": 100.80095629999414,
+    "input_file_sha256": "82a3c5dad6593a5bcff388bb121e323ef6a7688e558b1c58f65006aeccb75a41",
+    "runtime": "Python",
+    "round": 1,
+    "runtime_order": 1
+  },
+  {
+    "metadata": {
+      "version": "26.1.0.3346908 (R2026a) Update 5",
+      "blas": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2)",
+      "lapack": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2) supporting Linear Algebra PACKage (LAPACK 3.12.1)",
+      "pid": 33876,
+      "arch": "win64",
+      "statistics_toolbox": true,
+      "threads": 1,
+      "status": "ok"
+    },
+    "elapsed_s": 96.37140850001015,
+    "input_file_sha256": "5a42ce6c98d74cb646b61d164bebe64c42ad21b15323b41295736d1a60f4d6bd",
+    "runtime": "MATLAB",
+    "round": 1,
+    "runtime_order": 2
+  },
+  {
+    "metadata": {
+      "version": "26.1.0.3346908 (R2026a) Update 5",
+      "blas": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2)",
+      "lapack": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2) supporting Linear Algebra PACKage (LAPACK 3.12.1)",
+      "pid": 23596,
+      "arch": "win64",
+      "statistics_toolbox": true,
+      "threads": 1,
+      "status": "ok"
+    },
+    "elapsed_s": 101.23990599997342,
+    "input_file_sha256": "44316513587de62dedab0bff9c107a02b651f9ed102b9a08af56ffda87407b2f",
+    "runtime": "MATLAB",
+    "round": 2,
+    "runtime_order": 1
+  },
+  {
+    "metadata": {
+      "pid": 13416,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "<local path>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "<local path>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ]
+    },
+    "elapsed_s": 108.01088020007592,
+    "input_file_sha256": "1b4d79d555aeb0ca705dcd79ead90fadf0cf0e57d88f2974552adc626b6ec2a4",
+    "runtime": "Python",
+    "round": 2,
+    "runtime_order": 2
+  },
+  {
+    "metadata": {
+      "pid": 30452,
+      "pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "<local path>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "<local path>\\OneDrive\\Desktop\\facultate\\master\\tapms\\pca\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ]
+    },
+    "elapsed_s": 102.3719957000576,
+    "input_file_sha256": "f4c7f82fc7b7f8c0a7aff374e2db55690b697dcd624f76571c81a22b2dc47858",
+    "runtime": "Python",
+    "round": 3,
+    "runtime_order": 1
+  },
+  {
+    "metadata": {
+      "version": "26.1.0.3346908 (R2026a) Update 5",
+      "blas": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2)",
+      "lapack": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2) supporting Linear Algebra PACKage (LAPACK 3.12.1)",
+      "pid": 36264,
+      "arch": "win64",
+      "statistics_toolbox": true,
+      "threads": 1,
+      "status": "ok"
+    },
+    "elapsed_s": 89.38341599993873,
+    "input_file_sha256": "1cd906607c09ec0b0f75f165cf4dd43fd1a7d49db2185a3d7807903c7e233947",
+    "runtime": "MATLAB",
+    "round": 3,
+    "runtime_order": 2
+  }
+]
